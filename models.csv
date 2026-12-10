@@ -5528,6 +5528,8 @@ L55RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,55 2026,mitv_cn
 L65RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,65 2026,mitv_cn
 L70RB-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2026,70 2026,mitv_cn
 L75RC-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2026,75 2026,mitv_cn
+L43RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,43 2027,mitv_cn
+L50RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,50 2027,mitv_cn
 L55RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,55 2027,mitv_cn
 L55RD-APD,tv,mitv,小米,,,REDMI 电视 A Pro 2027,55 2027 优选版,mitv_cn
 L65RD-AP,tv,mitv,小米,,,REDMI 电视 A Pro 2027,65 2027,mitv_cn
@@ -10724,6 +10726,8 @@ M531DA,mob,xiaomi,小米,P12A,chagall,Xiaomi 17T,国行版,xiaomi
 M025EC,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,国行版,xiaomi
 2602EPTC0G,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,国际版,xiaomi
 2602EPTC0R,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,日本版 (无锁),xiaomi
+M261DB,mob,xiaomi,小米,Q3,venice,Xiaomi 18,国行版,xiaomi
+26122PN61G,mob,xiaomi,小米,Q3,venice,Xiaomi 18,国际版,xiaomi
 M610BB,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,国行版,xiaomi
 2609BPN61G,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,国际版,xiaomi
 2609BPN61I,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,印度版,xiaomi
@@ -11631,6 +11635,7 @@ M2101K9C,mob,xiaomi,小米,K9,renoir,小米 11 青春版,,xiaomi_cn
 2605EPN8EC,mob,xiaomi,小米,P3S,byron,Xiaomi 17 Max,,xiaomi_cn
 M531DA,mob,xiaomi,小米,P12A,chagall,Xiaomi 17T,,xiaomi_cn
 M025EC,mob,xiaomi,小米,P12U,warhol,Xiaomi 17T Pro,,xiaomi_cn
+M261DB,mob,xiaomi,小米,Q3,venice,Xiaomi 18,,xiaomi_cn
 M610BB,mob,xiaomi,小米,Q5,hongkong,Xiaomi 18 Pro,,xiaomi_cn
 M154FF,mob,xiaomi,小米,Q2,madrid,Xiaomi 18 Pro Max,,xiaomi_cn
 2608BPX34C,mob,xiaomi,小米,Q18,lhasa,Xiaomi 18 Fold,,xiaomi_cn
@@ -12111,6 +12116,8 @@ M531DA,mob,xiaomi,Xiaomi,P12A,chagall,Xiaomi 17T,China,xiaomi_en
 2602EPTC0G,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,Global,xiaomi_en
 2602EPTC0R,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,Japan (SIM Free),xiaomi_en
 M025EC,mob,xiaomi,Xiaomi,P12U,warhol,Xiaomi 17T Pro,China,xiaomi_en
+26122PN61G,mob,xiaomi,Xiaomi,Q3,venice,Xiaomi 18,Global,xiaomi_en
+M261DB,mob,xiaomi,Xiaomi,Q3,venice,Xiaomi 18,China,xiaomi_en
 2609BPN61G,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,Global,xiaomi_en
 2609BPN61I,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,India,xiaomi_en
 M610BB,mob,xiaomi,Xiaomi,Q5,hongkong,Xiaomi 18 Pro,China,xiaomi_en
