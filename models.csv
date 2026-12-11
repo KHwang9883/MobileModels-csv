@@ -4593,6 +4593,7 @@ DBY2-L09,pad,huawei,HUAWEI,,Debussy2,HUAWEI MatePad Air,LTE,huawei_global_en
 BKY-W09,pad,huawei,HUAWEI,,Banksy,HUAWEI MatePad 12 X,Wi-Fi,huawei_global_en
 LRT-W09,pad,huawei,HUAWEI,,Laurent,HUAWEI MatePad 12 X,2025 Wi-Fi,huawei_global_en
 WKI-W09,pad,huawei,HUAWEI,,Wooki,HUAWEI MatePad Air 2026,Wi-Fi,huawei_global_en
+AST-W09,pad,huawei,HUAWEI,,Austen,HUAWEI MatePad Air Z,Wi-Fi,huawei_global_en
 MRX-W09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi,huawei_global_en
 MRX-W29,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 Wi-Fi,huawei_global_en
 MRX-AL09,pad,huawei,HUAWEI,,Marx,HUAWEI MatePad Pro,10.8 LTE,huawei_global_en
@@ -10443,8 +10444,10 @@ M2320W1,watch,xiaomi,小米,M61C,axolotlaxie,Xiaomi Watch 2,,xiaomi-wear
 M2234W1,watch,xiaomi,小米,M61,axolotl,Xiaomi Watch 2 Pro,蓝牙版,xiaomi-wear
 M2233W1,watch,xiaomi,小米,M61,axolotlte,Xiaomi Watch 2 Pro,LTE,xiaomi-wear
 M2501W1,watch,xiaomi,小米,O61,grass,Xiaomi Watch 5,蓝牙版,xiaomi-wear
-M2505W1,watch,xiaomi,小米,O61LTE,grasslte,Xiaomi Watch 5,LTE,xiaomi-wear
+M2505W1,watch,xiaomi,小米,O61LTE,grasslte,Xiaomi Watch 5,eSIM 版,xiaomi-wear
 M2501W1,watch,xiaomi,小米,O61W,blenny,Xiaomi Watch 5,国际版,xiaomi-wear
+M2609W1,watch,xiaomi,小米,,,Xiaomi Watch 6,蓝牙版,xiaomi-wear
+M2522W1,watch,xiaomi,小米,,,Xiaomi Watch 6,eSIM 版,xiaomi-wear
 REDMIWT02,watch,xiaomi,小米,,,Mi Watch Lite,国际版,xiaomi-wear
 XMWT06,watch,xiaomi,小米,,,小米手表 Color,,xiaomi-wear
 XMWTCL01,watch,xiaomi,小米,,,小米手表 Color,运动版 国行版,xiaomi-wear
@@ -10472,6 +10475,8 @@ M2517W1,watch,xiaomi,小米,P62,,Xiaomi Watch S5,eSIM 版,xiaomi-wear
 M2606W1,watch,xiaomi,小米,Q63,,Xiaomi Watch S5 41mm,,xiaomi-wear
 M2607W1,watch,xiaomi,小米,Q63,,Xiaomi Watch S5 41mm,透明版,xiaomi-wear
 M2442G1,glass,xiaomi,小米,O95,,Xiaomi AI Glasses,,xiaomi-wear
+M2557G1,glass,xiaomi,小米,,,Xiaomi AI Glasses Pro,大框,xiaomi-wear
+M2563G1,glass,xiaomi,小米,,,Xiaomi AI Glasses Pro,小框,xiaomi-wear
 HMSH01GE,band,xiaomi,小米,,,Redmi 手环,,xiaomi-wear
 M2101B1,band,xiaomi,小米,K67,,Redmi Smart Band Pro,国际版,xiaomi-wear
 M2225B1,band,xiaomi,小米,M69B,,Redmi 手环 2,,xiaomi-wear
