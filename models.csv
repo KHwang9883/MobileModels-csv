@@ -4940,6 +4940,7 @@ M468Q,mob,meizu,魅族,,m2468,魅族 21 Note,公开版,meizu
 M468H,mob,meizu,魅族,,m2468,魅族 21 Note,国际版,meizu
 M582Q,mob,meizu,魅族,,m2582,魅族 22,,meizu
 M582V,mob,meizu,魅族,,m2582,魅族 22,16GB+1TB,meizu
+M518Q,mob,meizu,魅族,,m2518,魅族 AI 小方块,,meizu
 M431Q,mob,meizu,魅族,,m2431,魅族 Lucky 08,公开版,meizu
 M852Q,mob,meizu,魅族,,m1852,魅族 X8,公开版,meizu
 M852H,mob,meizu,魅族,,m1852,魅族 X8,国际版,meizu
@@ -5042,6 +5043,7 @@ M416H,mob,meizu,魅族,,m2416,魅族 Mblu 21,国际版,meizu
 M416L,mob,meizu,魅族,,m2416,魅族 Mblu 21,国际版,meizu
 M511H,mob,meizu,魅族,,m2511,魅族 Mblu 22,国际版,meizu
 M512H,mob,meizu,魅族,,m2512,魅族 Mblu 22 Pro,国际版,meizu
+M2621Q,mob,meizu,魅族,,m2621,魅蓝 30,,meizu
 S685Q,mob,meizu,魅族,,s25,魅蓝 Max,公开版,meizu
 S685M,mob,meizu,魅族,,s25,魅蓝 Max,移动版,meizu
 S685C,mob,meizu,魅族,,s25,魅蓝 Max,电信版,meizu
@@ -5150,6 +5152,7 @@ M468Q,mob,meizu,MEIZU,,m2468,MEIZU 21 Note,China,meizu_en
 M468H,mob,meizu,MEIZU,,m2468,MEIZU 21 Note,Global,meizu_en
 M582Q,mob,meizu,MEIZU,,m2582,MEIZU 22,,meizu_en
 M582V,mob,meizu,MEIZU,,m2582,MEIZU 22,16GB+1TB,meizu_en
+M518Q,mob,meizu,MEIZU,,m2518,MEIZU AI Cube,,meizu_en
 M431Q,mob,meizu,MEIZU,,m2431,MEIZU Lucky 08,,meizu_en
 M463H,mob,meizu,MEIZU,,m71,MEIZU m1 note,Global,meizu_en
 M463M,mob,meizu,MEIZU,,m71,MEIZU m1 note,China Mobile,meizu_en
@@ -5251,6 +5254,7 @@ M416H,mob,meizu,MEIZU,,m2416,MEIZU Mblu 21,Global,meizu_en
 M416L,mob,meizu,MEIZU,,m2416,MEIZU Mblu 21,Global,meizu_en
 M511H,mob,meizu,MEIZU,,m2511,MEIZU Mblu 22,Global,meizu_en
 M512H,mob,meizu,MEIZU,,m2512,MEIZU Mblu 22 Pro,Global,meizu_en
+M2621Q,mob,meizu,MEIZU,,m2621,mblu 30,,meizu_en
 S685H,mob,meizu,MEIZU,,s25,MEIZU M3 Max,Global,meizu_en
 S685Q,mob,meizu,MEIZU,,s25,MEIZU M3 Max,China,meizu_en
 S685M,mob,meizu,MEIZU,,s25,MEIZU M3 Max,China Mobile,meizu_en
