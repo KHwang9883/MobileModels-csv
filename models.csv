@@ -7011,6 +7011,7 @@ PMC110,mob,oppo,OPPO,,baikal-b4,OPPO A6c,,oppo_cn
 PLT150,mob,oppo,OPPO,,baikal-b5,OPPO A7i,,oppo_cn
 PYE110,mob,oppo,OPPO,,doraemon-b5,OPPO A7 Pro,,oppo_cn
 PYC110,mob,oppo,OPPO,,doraemon-m,OPPO A7 Pro Max,,oppo_cn
+PNC110,mob,oppo,OPPO,,,OPPO A7 Ultra,,oppo_cn
 PBCM30,mob,oppo,OPPO,,,OPPO K1,,oppo_cn
 PCGM00,mob,oppo,OPPO,,,OPPO K3,全网通版,oppo_cn
 PCGT00,mob,oppo,OPPO,,,OPPO K3,移动版,oppo_cn
@@ -11294,6 +11295,9 @@ XIG05,mob,xiaomi,小米,N16,garnet,Redmi Note 13 Pro,5G 日本版 (KDDI),xiaomi
 2609FRA74I,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 印度版,xiaomi
 2609FRA56I,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 印度版,xiaomi
 2609FRA74T,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 沙特版,xiaomi
+M077CE,mob,xiaomi,小米,P19R,"mist, mist_r",REDMI Note 18,国行版,xiaomi
+M540BF,mob,xiaomi,小米,Q16S,zadar,REDMI Note 18 Pro,国行版,xiaomi
+M841EE,mob,xiaomi,小米,Q16X,canberra,REDMI Note 18 Pro Max,国行版,xiaomi
 M2004J7AC,mob,xiaomi,小米,J7A,atom,Redmi 10X 5G,,xiaomi
 M2004J7BC,mob,xiaomi,小米,J7B,bomb,Redmi 10X Pro 5G,,xiaomi
 M2003J15SC,mob,xiaomi,小米,J15S,merlin,Redmi 10X 4G,,xiaomi
@@ -11435,6 +11439,9 @@ M1903C3GI,mob,xiaomi,小米,C3G,tiare,Redmi Go,印度版,xiaomi
 2603ARP14G,pad,xiaomi,小米,P85,guitar,REDMI Pad 2 9.7,国际版,xiaomi
 2604ERP4DC,pad,xiaomi,小米,P85X,erhu,REDMI Pad 2 SE 4G,国行版,xiaomi
 2604ERP4DG,pad,xiaomi,小米,P85X,erhu,REDMI Pad 2 9.7 4G,国际版,xiaomi
+M887FA,pad,xiaomi,小米,O84R,"taiko, taiko_r",REDMI Pad 3,国行版,xiaomi
+2610FRP38G,pad,xiaomi,小米,O84R,"taiko, taiko_r",REDMI Pad 3,国际版,xiaomi
+2610FRP38I,pad,xiaomi,小米,O84R,"taiko, taiko_r",REDMI Pad 3,印度版,xiaomi
 25079RPDCC,pad,xiaomi,小米,O88,turner,REDMI K Pad,,xiaomi
 26048RP6AC,pad,xiaomi,小米,P88,yili,REDMI K Pad 2,,xiaomi
 M1805E10A,mob,xiaomi,小米,E10,beryllium,POCO F1,国际版,xiaomi
@@ -11483,7 +11490,7 @@ M2102J20SI,mob,xiaomi,小米,J20S,"vayu, bhima",POCO X3 Pro,印度版,xiaomi
 2412DPC0AI,mob,xiaomi,小米,O10,rodin,POCO X7 Pro,印度版,xiaomi
 2607DPC18G,mob,xiaomi,小米,Q16,"iolite, moscow",POCO X8,国际版,xiaomi
 2607DPC18I,mob,xiaomi,小米,Q16,"iolite, moscow",POCO X8,印度版,xiaomi
-2609CPC5FG,mob,xiaomi,小米,Q16X,darwin,POCO X8s,国际版,xiaomi
+2609CPC5FG,mob,xiaomi,小米,Q10C,darwin,POCO X8s,国际版,xiaomi
 2609FPC74I,mob,xiaomi,小米,Q16U,brussels,POCO X8 Power,印度版,xiaomi
 2511FPC34G,mob,xiaomi,小米,P10,klee,POCO X8 Pro,国际版,xiaomi
 2511FPC34I,mob,xiaomi,小米,P10,klee,POCO X8 Pro,印度版,xiaomi
@@ -11887,6 +11894,9 @@ M2104K10AC,mob,xiaomi,小米,K10A,chopin,Redmi Note 10 Pro,,xiaomi_cn
 26021RN18C,mob,xiaomi,小米,P19,mist,REDMI Note 17,,xiaomi_cn
 2607DRA18C,mob,xiaomi,小米,Q16,"iolite, moscow",REDMI Note 17 Pro,,xiaomi_cn
 2607DRA18C,mob,xiaomi,小米,Q16,"iolite, moscow",REDMI Note 17 Pro 焕新版,,xiaomi_cn
+M077CE,mob,xiaomi,小米,P19R,"mist, mist_r",REDMI Note 18,,xiaomi_cn
+M540BF,mob,xiaomi,小米,Q16S,zadar,REDMI Note 18 Pro,,xiaomi_cn
+M841EE,mob,xiaomi,小米,Q16X,canberra,REDMI Note 18 Pro Max,,xiaomi_cn
 M2004J7AC,mob,xiaomi,小米,J7A,atom,Redmi 10X 5G,,xiaomi_cn
 M2004J7BC,mob,xiaomi,小米,J7B,bomb,Redmi 10X Pro 5G,,xiaomi_cn
 M2003J15SC,mob,xiaomi,小米,J15S,merlin,Redmi 10X 4G,,xiaomi_cn
@@ -11958,6 +11968,7 @@ M1803E6C,mob,xiaomi,小米,E6,ysl,红米 S2,联通电信定制版,xiaomi_cn
 2509BRP2DC,pad,xiaomi,小米,P83X,organ,REDMI Pad 2 Pro 5G,,xiaomi_cn
 2603ARP14C,pad,xiaomi,小米,P85,guitar,REDMI Pad 2 SE,,xiaomi_cn
 2604ERP4DC,pad,xiaomi,小米,P85X,erhu,REDMI Pad 2 SE 4G,,xiaomi_cn
+M887FA,pad,xiaomi,小米,O84R,"taiko, taiko_r",REDMI Pad 3,,xiaomi_cn
 25079RPDCC,pad,xiaomi,小米,O88,turner,REDMI K Pad,,xiaomi_cn
 26048RP6AC,pad,xiaomi,小米,P88,yili,REDMI K Pad 2,,xiaomi_cn
 FYJ01QP,mob,xiaomi,小米,,Babel,小米米家翻译机,,xiaomi_cn
@@ -12651,6 +12662,9 @@ XIG05,mob,xiaomi,Xiaomi,N16,garnet,Redmi Note 13 Pro 5G,Japan (KDDI),xiaomi_en
 2609FRA74I,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,India,xiaomi_en
 2609FRA56I,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,India,xiaomi_en
 2609FRA74T,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,Saudi Arabia,xiaomi_en
+M077CE,mob,xiaomi,Xiaomi,P19R,"mist, mist_r",REDMI Note 18,China,xiaomi_en
+M540BF,mob,xiaomi,Xiaomi,Q16S,zadar,REDMI Note 18 Pro,China,xiaomi_en
+M841EE,mob,xiaomi,Xiaomi,Q16X,canberra,REDMI Note 18 Pro Max,China,xiaomi_en
 M2004J7AC,mob,xiaomi,Xiaomi,J7A,atom,Redmi 10X 5G,China,xiaomi_en
 M2004J7BC,mob,xiaomi,Xiaomi,J7B,bomb,Redmi 10X Pro 5G,China,xiaomi_en
 M2003J15SC,mob,xiaomi,Xiaomi,J15S,merlin,Redmi 10X 4G,China,xiaomi_en
@@ -12804,7 +12818,7 @@ M2102J20SI,mob,xiaomi,Xiaomi,J20S,"vayu, bhima",POCO X3 Pro,India,xiaomi_en
 2412DPC0AI,mob,xiaomi,Xiaomi,O10,rodin,POCO X7 Pro,India,xiaomi_en
 2607DPC18G,mob,xiaomi,Xiaomi,Q16,"iolite, moscow",POCO X8,Global,xiaomi_en
 2607DPC18I,mob,xiaomi,Xiaomi,Q16,"iolite, moscow",POCO X8,India,xiaomi_en
-2609CPC5FG,mob,xiaomi,Xiaomi,Q16X,darwin,POCO X8s,Global,xiaomi_en
+2609CPC5FG,mob,xiaomi,Xiaomi,Q10C,darwin,POCO X8s,Global,xiaomi_en
 2609FPC74I,mob,xiaomi,Xiaomi,Q16U,brussels,POCO X8 Power,India,xiaomi_en
 2511FPC34G,mob,xiaomi,Xiaomi,P10,klee,POCO X8 Pro,Global,xiaomi_en
 2511FPC34I,mob,xiaomi,Xiaomi,P10,klee,POCO X8 Pro,India,xiaomi_en
@@ -12948,6 +12962,9 @@ M367FC,pad,xiaomi,Xiaomi,Q81A,yingtian,Xiaomi Pad 9 Pro Max,China,xiaomi_en
 2603ARP14C,pad,xiaomi,Xiaomi,P85,guitar,REDMI Pad 2 SE,China,xiaomi_en
 2604ERP4DG,pad,xiaomi,Xiaomi,P85X,erhu,REDMI Pad 2 9.7 4G,Global,xiaomi_en
 2604ERP4DC,pad,xiaomi,Xiaomi,P85X,erhu,REDMI Pad 2 SE 4G,China,xiaomi_en
+2610FRP38G,pad,xiaomi,Xiaomi,O84R,"taiko, taiko_r",REDMI Pad 3,Global,xiaomi_en
+2610FRP38I,pad,xiaomi,Xiaomi,O84R,"taiko, taiko_r",REDMI Pad 3,India,xiaomi_en
+M887FA,pad,xiaomi,Xiaomi,O84R,"taiko, taiko_r",REDMI Pad 3,China,xiaomi_en
 25079RPDCC,pad,xiaomi,Xiaomi,O88,turner,REDMI K Pad,China,xiaomi_en
 26048RP6AC,pad,xiaomi,Xiaomi,P88,yili,REDMI K Pad 2,China,xiaomi_en
 2405CPCFBG,pad,xiaomi,Xiaomi,N83P,dizi,POCO Pad,Wi-Fi Global,xiaomi_en
