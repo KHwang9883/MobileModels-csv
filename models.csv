@@ -11295,9 +11295,9 @@ XIG05,mob,xiaomi,小米,N16,garnet,Redmi Note 13 Pro,5G 日本版 (KDDI),xiaomi
 2609FRA74I,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 印度版,xiaomi
 2609FRA56I,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 印度版,xiaomi
 2609FRA74T,mob,xiaomi,小米,Q16U,brussels,REDMI Note 17 Pro Max,5G 沙特版,xiaomi
-M077CE,mob,xiaomi,小米,P19R,"mist, mist_r",REDMI Note 18,国行版,xiaomi
+M077CE,mob,xiaomi,小米,P19R,"mist, mist_r, bath",REDMI Note 18,国行版,xiaomi
 M540BF,mob,xiaomi,小米,Q16S,zadar,REDMI Note 18 Pro,国行版,xiaomi
-M841EE,mob,xiaomi,小米,Q16X,canberra,REDMI Note 18 Pro Max,国行版,xiaomi
+M841EE,mob,xiaomi,小米,Q16T,canberra,REDMI Note 18 Pro Max,国行版,xiaomi
 M2004J7AC,mob,xiaomi,小米,J7A,atom,Redmi 10X 5G,,xiaomi
 M2004J7BC,mob,xiaomi,小米,J7B,bomb,Redmi 10X Pro 5G,,xiaomi
 M2003J15SC,mob,xiaomi,小米,J15S,merlin,Redmi 10X 4G,,xiaomi
@@ -11894,9 +11894,9 @@ M2104K10AC,mob,xiaomi,小米,K10A,chopin,Redmi Note 10 Pro,,xiaomi_cn
 26021RN18C,mob,xiaomi,小米,P19,mist,REDMI Note 17,,xiaomi_cn
 2607DRA18C,mob,xiaomi,小米,Q16,"iolite, moscow",REDMI Note 17 Pro,,xiaomi_cn
 2607DRA18C,mob,xiaomi,小米,Q16,"iolite, moscow",REDMI Note 17 Pro 焕新版,,xiaomi_cn
-M077CE,mob,xiaomi,小米,P19R,"mist, mist_r",REDMI Note 18,,xiaomi_cn
+M077CE,mob,xiaomi,小米,P19R,"mist, mist_r, bath",REDMI Note 18,,xiaomi_cn
 M540BF,mob,xiaomi,小米,Q16S,zadar,REDMI Note 18 Pro,,xiaomi_cn
-M841EE,mob,xiaomi,小米,Q16X,canberra,REDMI Note 18 Pro Max,,xiaomi_cn
+M841EE,mob,xiaomi,小米,Q16T,canberra,REDMI Note 18 Pro Max,,xiaomi_cn
 M2004J7AC,mob,xiaomi,小米,J7A,atom,Redmi 10X 5G,,xiaomi_cn
 M2004J7BC,mob,xiaomi,小米,J7B,bomb,Redmi 10X Pro 5G,,xiaomi_cn
 M2003J15SC,mob,xiaomi,小米,J15S,merlin,Redmi 10X 4G,,xiaomi_cn
@@ -12662,9 +12662,9 @@ XIG05,mob,xiaomi,Xiaomi,N16,garnet,Redmi Note 13 Pro 5G,Japan (KDDI),xiaomi_en
 2609FRA74I,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,India,xiaomi_en
 2609FRA56I,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,India,xiaomi_en
 2609FRA74T,mob,xiaomi,Xiaomi,Q16U,brussels,REDMI Note 17 Pro Max 5G,Saudi Arabia,xiaomi_en
-M077CE,mob,xiaomi,Xiaomi,P19R,"mist, mist_r",REDMI Note 18,China,xiaomi_en
+M077CE,mob,xiaomi,Xiaomi,P19R,"mist, mist_r, bath",REDMI Note 18,China,xiaomi_en
 M540BF,mob,xiaomi,Xiaomi,Q16S,zadar,REDMI Note 18 Pro,China,xiaomi_en
-M841EE,mob,xiaomi,Xiaomi,Q16X,canberra,REDMI Note 18 Pro Max,China,xiaomi_en
+M841EE,mob,xiaomi,Xiaomi,Q16T,canberra,REDMI Note 18 Pro Max,China,xiaomi_en
 M2004J7AC,mob,xiaomi,Xiaomi,J7A,atom,Redmi 10X 5G,China,xiaomi_en
 M2004J7BC,mob,xiaomi,Xiaomi,J7B,bomb,Redmi 10X Pro 5G,China,xiaomi_en
 M2003J15SC,mob,xiaomi,Xiaomi,J15S,merlin,Redmi 10X 4G,China,xiaomi_en
